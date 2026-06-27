@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form onsubmit="loginValidation(event)">
+        <input type="text" placeholder="Enter your name " id="name"><br><br>
+        <input type="text" placeholder="Enter your password" id="password"><br><br>
+        <input type="submit" value="login">
+    </form>
+    <script>
+
+
+     function loginValidation(event) {
+            event.preventDefault();
+            var name = document.getElementById("name")
+            var password = document.getElementById("password")
+           
+            if (name.value == "" || password.value == "") {
+                name.style.backgroundColor = "red";
+                 password.style.backgroundColor = "red";
+                setTimeout(function() {
+                  
+                    alert("Please fill  all details");
+                }, 1000);
+               
+            }
+            else if (password.length < 8) {
+                alert("Password must be at least 8 characters long");
+            }
+          
+             else {
+                alert("Invalid username or password");
+            }
+        } 
+
+
+
+
+
+
+
+
+
+
+
+
+        // var a=10
+        // var b=10
+        // console.log(a==b)
+        // var a = Symbol(10)
+        // var b = Symbol(10)
+        // console.log(a==b)
+        // var a = Symbol('hii')
+        // var b = Symbol('hii')
+        // console.log(a==b)
+
+        // var currentDate = new Date()
+        // console.log(currentDate)
+        // var heading=document.createElement('h1')
+        // heading.innerHTML=currentDate
+        // document.body.appendChild(heading)
+
+        // var yearData = currentDate.getFullYear()
+        // console.log(yearData)
+        // var monthData = currentDate.getMonth()
+        //     console.log(monthData)
+        // var dateData = currentDate.getDate()
+        // console.log(dateData)
+        // var hourData = currentDate.getHours()
+        // console.log(hourData)
+        // var minuteData = currentDate.getMinutes()
+        // console.log(minuteData)
+        // var secondData = currentDate.getSeconds()
+        // console.log(secondData)
+        // var millisecondData = currentDate.getMilliseconds()
+        // console.log(millisecondData)    
+        // var timmedata = currentDate.getTime()
+        // console.log(timmedata)
+        // var dayData = currentDate.getDay()
+        // console.log(dayData)
+
+
+
+    //    var currentDate = new Date() 
+    //    var modifiedDate = currentDate.setFullYear(2024,11,3)
+    //    currentDate.setHours(6)
+    //         console.log(currentDate)
+            
+
+        // var a = [10, 20, 30, 40, 50]
+        // console.log((Math.max(...a)))
+        // var b = 5.7
+        // console.log(Math.round(b))
+        // console.log(Math.floor(b))
+        // console.log(Math.ceil(b))
+        // console.log(Math.trunc(b))
+        // console.log(Math.abs(b))
+        // console.log(Math.sqrt(b))
+        // console.log(Math.pow(b,2))
+        // console.log(Math.random()*1000)
+        // console.log(Math.floor(Math.random()*1000))
+
+
+
+        // var age = prompt("Enter Your age")
+        // if (age >= 18) {
+        //     alert("You are eligible ")
+        // } else {
+        //     alert("You are not eligible ")
+        // }
+
+
+
+        // let cookies = 1
+        // do {
+        //     console.log("Ram, ate cookie number " + cookies)
+        //     cookies++;
+
+        // } while (cookies <= 5)
+
+//         for (let i = 0; i < 10; i++) {
+//   if (i === 3) {
+//     break;
+//   }
+//   console.log("The number is " + i);
+// }
+ 
+// for (let i = 0; i < 10; i++) {
+//   if (i === 3) {
+//     continue; // skips the current iteration
+//   }
+//   console.log("The number is " + i);
+// }
+
+
+
+
+// var day = prompt("Enter the day number (0-6):");
+// switch (day) {
+//   case "0":
+//     console.log("Sunday");
+//     break;
+//   case "1":
+//     console.log("Monday");
+//     break;
+//   case "2":
+//     console.log("Tuesday");
+//     break;
+//   case "3":
+//     console.log("Wednesday");
+//     break;
+//   case "4":
+//     console.log("Thursday");
+//     break;
+//   case "5":
+//     console.log("Friday");
+//     break;
+//   case "6":
+//     console.log("Saturday");
+//     break;
+//   default:
+//     console.log("Invalid day number");
+// }
+
+// var pin = 1234
+// var userPin = prompt("Enter your pin number:")
+// if (userPin == pin) {
+//     alert("Pin is correct")
+// } else {
+//     alert("Pin is incorrect")
+// }
+
+
+// var pin = 1234
+// var userPin
+// do {
+//     userPin = prompt("Enter your pin number:")
+//     if (userPin == pin) {
+//         alert("Pin is correct")
+        
+//     } else {
+//         alert("Pin is incorrect, please try again.")
+//     }
+// } while (pin != userPin)
+
+
+
+
+
+
+
+
+
+
+
+
+       
+    </script>
+</body>
+</html>
